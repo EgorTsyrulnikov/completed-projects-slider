@@ -9,5 +9,5 @@
 ## Материалы
 
 - [Макет задания в Figma](https://www.figma.com/design/D4rkmpfIjEC3GwYBPgE1vd/Slider)
-- [Фотографии интерьеров](https://github.com/dasha2002moroz/Slider-Skillfactory/tree/HEAD/image) и данные объектов из открытой версии учебного задания.
+- Фотографии, стрелки и данные трёх проектов взяты из макета задания в Figma.
 - [Yeseva One](https://fontsource.org/fonts/yeseva-one) и [Nunito Sans](https://fontsource.org/fonts/nunito-sans). Тексты лицензий находятся в папке `assets`.
